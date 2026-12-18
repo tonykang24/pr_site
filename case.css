@@ -24,6 +24,7 @@ a{color:inherit;text-decoration:none}
 .logo{font-weight:700;font-size:18px;letter-spacing:.02em}
 .logo span{color:var(--accent)}
 .back{font-size:14px;color:var(--muted);transition:color .2s}
+.back-group{display:flex;align-items:center;gap:var(--s4)}
 .back:hover{color:var(--accent)}
 
 /* hero */
@@ -190,3 +191,6 @@ footer{border-top:1px solid var(--line);padding:var(--s7) 0;text-align:center;co
   .doc-cta .doc-arrow{display:none}
 }
 @media(max-width:480px){.wrap{padding:0 20px}.topbar .bar{padding:0 20px}}
+
+/* 모바일에서 eyebrow 알약이 두 줄로 꺾이지 않게 자간·크기를 줄인다 */
+@media(max-width:480px){.eyebrow{font-size:11px;letter-spacing:.08em;padding:6px 12px}}

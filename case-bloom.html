@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>블룸 사이클 (Bloom Cycle) — 케이스 스터디 | 강기호</title>
-<meta name="description" content="직접 때리지 않는 덱빌딩 '블룸 사이클'의 키워드 반응 시스템 기획." />
+<meta name="description" content="키워드 조합 덱빌딩 '블룸 사이클'의 키워드 반응 시스템 기획." />
 <meta property="og:title" content="블룸 사이클 (Bloom Cycle) — 케이스 스터디 | 강기호" />
-<meta property="og:description" content="직접 때리지 않는 덱빌딩 '블룸 사이클'의 키워드 반응 시스템 기획." />
+<meta property="og:description" content="키워드 조합 덱빌딩 '블룸 사이클'의 키워드 반응 시스템 기획." />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="ko_KR" />
 <link rel="icon" href="favicon.ico" sizes="any" />
@@ -22,15 +22,18 @@
 <header class="topbar">
   <div class="bar">
     <a href="index.html" class="logo">강기호<span>.</span></a>
-    <a href="projects.html" class="back">← 프로젝트로</a>
+    <div class="back-group">
+      <a href="projects.html" class="back">← 프로젝트로</a>
+      <a href="ai.html" class="back">← AI로</a>
+    </div>
   </div>
 </header>
 
 <section class="case-hero">
   <div class="wrap">
     <span class="eyebrow reveal">Case Study · 블룸 사이클 (Bloom Cycle)</span>
-    <h1 class="case-title reveal">직접 때리지 않는<br />덱빌딩</h1>
-    <p class="case-sub reveal">카드로 적을 직접 때리지 않습니다. 키워드를 심어 두면, 키워드끼리 반응한 결과가 적을 무너뜨리는 턴제 덱빌딩 전투를 기획했습니다.</p>
+    <h1 class="case-title reveal">정원사의 로그라이크</h1>
+    <p class="case-sub reveal">전투와 식물의 성장을 합쳐 식물의 성장이 적에게 공격이 되는 덱빌딩 게임</p>
     <div class="case-meta reveal">
       <span class="m"><b>역할</b>기획 · 시스템 설계</span>
       <span class="m"><b>형태</b>1인 작업 + AI 협업</span>
@@ -52,62 +55,16 @@
     </a>
 
     <div class="case-block reveal">
-      <div class="cb-label">목적 / 기획 의도</div>
+      <div class="cb-label">기획 의도</div>
       <p class="pullquote">"직접 공격을 덜어내면,<br />덱빌딩에 무엇이 남을까?"</p>
       <div class="emo-grid">
         <div class="emo">
-          <div class="em-t">목적 · 무엇을 푸나</div>
-          <div class="em-d">기존 덱빌딩에서 플레이어의 핵심 질문은 "이번 턴에 얼마나 때릴까"입니다. 블룸 사이클은 이 질문을 <span class="em">"어떤 키워드를 어떻게 심을까"</span>로 바꿉니다.</div>
+          <div class="em-t">기획 의도</div>
+          <div class="em-d">기존 덱빌딩 게임은 적의 공격과 방어를 예측하고 이에 대응하는 플레이를 요구하면서 플레이어의 지적 유희를 통해 성취감을 느낍니다. 하지만 게임 장르가 오래 이어짐에 따라 새로움과 성취감이 점점 줄어들었고 이에 새로운 스타일의 전투를 도입해 다시금 성취감을 느끼도록 하는 것이 이 게임의 목표입니다.</div>
         </div>
         <div class="emo">
-          <div class="em-t">기획 의도 · 왜 키워드 반응인가</div>
-          <div class="em-d">직접 피해 카드를 덜어내고 카드 대부분을 키워드를 심는 도구로 바꾸면, 적을 깎는 일은 키워드끼리 반응한 결과가 맡습니다. 전투의 무게중심이 "때리기"에서 "심기"로 옮겨 가기 때문입니다.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-block reveal">
-      <div class="cb-label">접근 / 설계 — 한 턴의 3단계</div>
-      <div class="flow">
-        <div class="flow-step">
-          <span class="fs-tag">수동</span>
-          <div class="fs-t">심기</div>
-          <div class="fs-d">카드 한 장이 적에게 키워드를 붙입니다. 플레이어가 직접 누르는 유일한 단계라, 시작점이 늘 분명합니다.</div>
-        </div>
-        <div class="flow-arrow" aria-hidden="true">→</div>
-        <div class="flow-step">
-          <span class="fs-tag">자동</span>
-          <div class="fs-t">반응</div>
-          <div class="fs-d">5가지 규칙대로 키워드끼리 그 자리서 결합합니다. 작은 입력 한 번이 여러 단계 결과로 풀려나갑니다.</div>
-        </div>
-        <div class="flow-arrow" aria-hidden="true">→</div>
-        <div class="flow-step">
-          <span class="fs-tag">자동</span>
-          <div class="fs-t">성장·전이</div>
-          <div class="fs-d">매 턴 끝에 키워드가 자라고, 바람을 타면 옆 적으로 퍼집니다. 플레이어가 손대지 않아도 저절로 진행되는 단계입니다.</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="case-block reveal">
-      <div class="cb-label">핵심 루프</div>
-      <div class="flow">
-        <div class="flow-step">
-          <span class="fs-tag">행동</span>
-          <div class="fs-t">키워드 심기</div>
-          <div class="fs-d">카드 한 장을 골라 적에게 키워드를 붙입니다. 한 턴에서 플레이어 손이 가는 입력은 이게 전부입니다.</div>
-        </div>
-        <div class="flow-arrow" aria-hidden="true">→</div>
-        <div class="flow-step">
-          <span class="fs-tag">보상</span>
-          <div class="fs-t">번지는 반응</div>
-          <div class="fs-d">키워드끼리 반응해 최대 4단까지 자동으로 풀리고, 여러 적이 동시에 깎입니다.</div>
-        </div>
-        <div class="flow-arrow" aria-hidden="true">→</div>
-        <div class="flow-step">
-          <span class="fs-tag">다음 동기</span>
-          <div class="fs-t">더 긴 연쇄</div>
-          <div class="fs-d">이번 판에 뽑은 카드로 어떤 조합이 더 길게 번질지, 다음 카드 선택이 곧 실험이 됩니다.</div>
+          <div class="em-t">원예와 전투의 결합</div>
+          <div class="em-d">블룸 사이클은 적에게 식물을 심고 그 식물을 성장시키면서 데미지를 가하는 전투 방식으로 전투를 진행하며 데미지를 주는 것 + 데미지를 가하기 위한 과정에도 전략적인 요소가 게임의 전략적인 사고를 촉발합니다. 그리고 데미지를 가하기 위한 과정을 거쳐 데미지가 한 번에 들어가면, 이를 시각적 요소와 조합해 플레이어들에게 더 큰 만족감을 제공할 수 있습니다.</div>
         </div>
       </div>
     </div>
@@ -115,10 +72,8 @@
     <div class="case-block reveal">
       <div class="cb-label">핵심 메커닉 — 키워드 반응</div>
       <ul class="mech-list">
-        <li>키워드 7가지(씨앗·새싹·개화·물·바람·독·약화)와 <b>반응 규칙 5가지</b>로 전투를 굴립니다.</li>
-        <li>카드 대부분은 직접 피해가 없습니다. 적 체력은 주로 <b class="em">키워드가 반응한 결과</b>가 깎습니다.</li>
-        <li>반응이 "언제" 일어나는지를 즉시 반응 · 바람 전이 · 자연 변화 3가지로 나눠, 카드 한 장이 <b>4단으로 자동 전개</b>됩니다.</li>
-        <li>사전 직업 선택은 없습니다. 카드 뽑기 흔적이 매 판 다른 플레이 스타일로 굳습니다.</li>
+        <li>키워드 7가지(씨앗·새싹·개화·물·바람·독·약화)와 반응 규칙 5가지</li>
+        <li>키워드 간의 상호작용으로 인한 간접적인 공격</li>
       </ul>
     </div>
 
@@ -133,68 +88,32 @@
         <div class="kw cat-state"><div class="kw-name">독</div><div class="kw-role">상태</div></div>
         <div class="kw cat-state"><div class="kw-name">약화</div><div class="kw-role">상태</div></div>
       </div>
-      <p style="margin-top:var(--s4);font-size:15px;color:var(--muted);line-height:1.8">키워드를 세 그룹으로 묶었습니다. 식물 사이클(씨앗·새싹·개화), 자연 매개(물·바람), 상태 변화(독·약화). 카드 한 장의 효과를 그룹 단위로 떠올릴 수 있게 했습니다.</p>
+      <p style="margin-top:var(--s4);font-size:15px;color:var(--muted);line-height:1.8">키워드를 식물 사이클(씨앗·새싹·개화), 자연 매개(물·바람), 상태 변화(독·약화)의 세 그룹으로 묶어 카드의 효과를 기억하기 쉽게 설계했습니다.</p>
     </div>
 
     <div class="case-block reveal">
       <div class="cb-label">설계 결정</div>
       <ul class="mech-list">
-        <li><b>직접 피해 카드 축소</b> — 직접 피해는 일부 카드에만 남기고, 나머지는 전부 키워드를 심는 도구로 바꿨습니다.</li>
-        <li><b>49가지가 아니라 5가지</b> — 가능한 조합은 49가지지만 정식 반응은 5가지로 압축했습니다. 외울 게 적어야 발견의 재미가 머리 아픔으로 뒤집히지 않습니다.</li>
-        <li><b>줄 세우지 않고 그 자리서 처리</b> — 반응을 큐에 모아 일괄 처리하는 대신 즉시 풀어, "왜 이 순서지?"를 따지지 않아도 인과가 화면에 그대로 보이게 했습니다.</li>
-        <li><b>광역 카드 삭제</b> — 바람 키워드 한 종으로 통합해, 카드 풀과 플레이어 인지 부담을 함께 줄였습니다.</li>
-        <li><b>블랙박스 공포 차단</b> — 자동 시스템이 깜깜이가 되지 않도록 반응표·바람 로그(보여주기)와 전이 10회 한도(막기)를 함께 설계했습니다.</li>
+        <li><b>직접 공격 카드의 최소화</b> — 직접 피해는 일부 카드에만 남기고 나머지는 전부 키워드를 심는 도구로 바꿨습니다.</li>
+        <li><b>키워드의 직관적 인과관계</b> — 키워드 간의 상호작용을 카드 사용 즉시 발동하게 만들어 키워드 간의 인과관계를 직관적으로 볼 수 있도록 설계했습니다.</li>
       </ul>
     </div>
 
     <div class="case-block reveal">
-      <div class="cb-label">설계 숫자</div>
-      <table class="spec-table">
-        <thead><tr><th>항목</th><th>값과 설명</th></tr></thead>
-        <tbody>
-          <tr><td>키워드 종류</td><td>7가지. 식물 3 + 자연 2 + 상태 2로 묶었습니다.</td></tr>
-          <tr><td>가능한 조합</td><td>49가지. 다 만들지 않습니다.</td></tr>
-          <tr><td>정식 반응 규칙</td><td>5가지. 49가지 조합 중 자주 쓰는 줄기만 정식 규칙으로 남겼습니다.</td></tr>
-          <tr><td>한 카드의 전개</td><td>최대 4단까지 자동으로 풀립니다. 즉시 반응 · 바람 전이 · 자연 변화 3가지 타이밍을 거칩니다.</td></tr>
-          <tr><td>바람 전이 한도</td><td>10회. 자동 시스템이 무한 루프에 빠지지 않도록 막습니다.</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="case-block reveal">
       <div class="cb-label">의도한 플레이어 경험</div>
-      <p style="margin-bottom:var(--s5)">두루뭉술한 "재미" 대신 네 가지 감정으로 쪼개 설계했습니다.</p>
-      <div class="emo-grid">
-        <div class="emo">
-          <div class="em-t">통제감</div>
-          <div class="em-d">자동 반응이 아무리 길게 이어져도, 그 첫 칸은 항상 플레이어가 고른 카드 한 장입니다.</div>
-        </div>
-        <div class="emo">
-          <div class="em-t">증폭감</div>
-          <div class="em-d">카드 한 장이 최대 4단까지 자동으로 번집니다. 입력 하나에 비해 화면의 변화가 큽니다.</div>
-        </div>
-        <div class="emo">
-          <div class="em-t">발견감</div>
-          <div class="em-d">규칙은 5가지뿐입니다. 카드를 섞다 보면 의외의 조합이 손에 잡힙니다.</div>
-        </div>
-        <div class="emo">
-          <div class="em-t">정체성</div>
-          <div class="em-d">사전 직업 선택이 없으니, 한 판 동안 뽑은 카드의 흔적이 그대로 그날의 플레이 스타일이 됩니다.</div>
-        </div>
-      </div>
-      <p style="margin-top:var(--s5)">이 네 감정이 모이는 자리가 <span class="em">카드 한 장에 여러 적이 동시에 깎이는 장면</span>입니다. 전투 설계 전체가 이 장면을 향해 있습니다.</p>
+      <p>직접 피해를 주는 일부 카드를 제외하고는 대부분의 공격이 키워드 간의 상호작용으로 피해를 입힙니다. 그래서 적을 공격하려면 그 적에게 이미 어떤 키워드가 붙어 있는지 확인하고 반응이 일어날 키워드를 심어야 하니 카드를 낼 때 데미지 수치보다 키워드 조합을 먼저 보게 됩니다. 계산한 대로 반응이 이어지는 순간 플레이어가 성취감을 느끼도록 하고 싶었습니다.</p>
     </div>
 
     <div class="case-block reveal">
       <div class="cb-label">회고 — 데미지를 어떻게 인지시킬 것인가</div>
-      <p>테스트에서 공격·피격 이펙트가 약해서, 플레이어들이 공격이 성공한 건지 내 체력이 닳은 건지를 잘 읽지 못했습니다. 블룸 사이클은 직접 공격이 없는 게임이라 데미지가 턴 끝과 키워드 상호작용 시점에 몰리는데, 이 구조는 "내가 때렸다"는 직관에서 다른 게임보다 불리하게 시작할 수밖에 없습니다. 그래서 턴 끝 일괄 처리를 버리고, <b class="em">키워드 트리거마다 0.2~0.3초 간격으로 터지는 순차 연쇄 애니메이션</b>으로 바꿨습니다. 여기에 히트스톱(맞는 순간 1~3프레임 정지)과 데미지에 비례하는 스크린 셰이크를 더해, 숫자가 빠지는 순간마다 화면이 한 번씩 반응하게 했습니다. 직관성이 구조적으로 불리하면 연출이 그만큼 더 일해야 한다는 걸 여기서 배웠습니다.</p>
+      <p>테스트에서 공격·피격 이펙트가 약해서 플레이어들이 공격이 성공한 건지 내 체력이 닳은 건지를 잘 읽지 못했습니다. 블룸 사이클은 직접 공격이 없는 게임이라 데미지가 턴 종료 시점과 키워드 상호작용 시점에 몰리는데 이 구조는 "내가 때렸다"는 직관성이 떨어질 수밖에 없는 구조였습니다. 그래서 턴 종료 시 일괄 처리를 버리고 키워드 트리거마다 일정 간격으로 터지는 순차 연쇄 애니메이션으로 바꿨습니다. 여기에 히트스톱(맞는 순간 1~3프레임 정지)과 데미지에 비례하는 스크린 셰이크를 더해 숫자가 빠지는 순간마다 화면이 한 번씩 반응하게 했습니다. 직관성이 구조적으로 불리하면 연출을 그만큼 더 보강해야 한다는 걸 배웠습니다.</p>
     </div>
 
     <div class="case-block reveal">
       <div class="cb-label">전체 제안서</div>
       <div class="pdf-frame">
         <iframe src="docs/bloomcycle-keyword-proposal.pdf#view=FitH" title="블룸 사이클 키워드 시스템 제안서" loading="lazy"></iframe>
-        <div class="pdf-fallback">브라우저에서 PDF 미리보기가 안 보이면 아래 버튼을 눌러 새 탭에서 여세요.</div>
+        <div class="pdf-fallback">브라우저에서 PDF 미리 보기가 안 보이면 아래 버튼을 눌러 새 탭에서 여세요.</div>
       </div>
       <p class="pdf-meta">블룸 사이클 키워드 시스템 제안서 — 키워드 7가지와 반응 규칙 5가지의 설계 의도와 결정 과정을 한 문서로 묶었습니다.</p>
       <div class="pdf-actions">
@@ -205,6 +124,7 @@
 
     <div class="bottom-nav reveal">
       <a href="projects.html" class="btn">← 프로젝트로 돌아가기</a>
+      <a href="ai.html" class="btn">← AI로 돌아가기</a>
       <a href="case-shovel.html" class="btn primary">다른 작업: 셔블 →</a>
     </div>
   </div>

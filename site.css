@@ -22,7 +22,7 @@
   --s6:32px; --s7:48px; --s8:64px; --s9:96px; --s10:120px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:hidden} /* 장식용 .glow가 화면 밖으로 나가 모바일에서 페이지 폭이 넓어지는 것 방지 */
 body{
   font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,system-ui,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
   background:var(--bg);
@@ -63,6 +63,8 @@ nav.links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-22
 
 /* ===== HERO ===== */
 .hero{display:flex;align-items:center;padding:calc(68px + var(--s8) * 2) 0 var(--s10)}
+/* flex 자식이 되면 .wrap이 내용 폭으로 줄어 가운데로 몰린다 — 다른 섹션과 같은 폭으로 편다 */
+.hero > .wrap{width:100%}
 .eyebrow{
   display:inline-block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;
   color:var(--accent);border:1px solid var(--line);border-radius:var(--r-pill);
@@ -378,3 +380,6 @@ footer{border-top:1px solid var(--line);padding:var(--s7) 0;text-align:center;co
   .wrap{padding:0 20px}
   .card{padding:var(--s5)}
 }
+
+/* 모바일에서 eyebrow 알약이 두 줄로 꺾이지 않게 자간·크기를 줄인다 */
+@media(max-width:480px){.eyebrow{font-size:11px;letter-spacing:.08em;padding:6px 12px}}
