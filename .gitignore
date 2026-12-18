@@ -14,3 +14,8 @@ desktop.ini
 # ---- Logs / temp ----
 *.log
 *.tmp
+
+# ---- Backups / handover (공개 저장소에 올리지 않음) ----
+*.bak
+*.bak[0-9]*
+Claude outputs/
